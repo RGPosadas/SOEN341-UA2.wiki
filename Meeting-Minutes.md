@@ -19,6 +19,8 @@
 * Who: whole team
 * We all met up and finally decided on all the technologies we will be using (issue #29). After trying to create specific tasks and user stories, we all thought it was wiser to brush up on our technical knowledge before even try to create the tasks.
 
+<br/> 
+
 ### Feb 7
 * Time: ~ 1 hour
 * Who: @andresvidoza and @RGPosadas
