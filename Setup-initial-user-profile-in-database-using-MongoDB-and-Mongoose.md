@@ -8,3 +8,5 @@ Now that we have our landing page set up, we need to store the users and their i
 6. Open RoboMongo/Robo3T, inside the small pop-up window, click **Create** and then **Save**. Finally, click **Connect**. On your left hand side, you should be able to see the toggle tree, choose **myapp** and go to **Collections**, then go to **users**. Here you can insert new document or remove document by simply right-click on **users** to populate the data. 
 
 * When insert documents, please follow the structure has been provided on the file _user_model.js_ in the folder _database_models_.
+
+* Youtube Link: https://www.youtube.com/watch?v=pWbMrx5rVBE
