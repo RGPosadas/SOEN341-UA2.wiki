@@ -45,4 +45,4 @@
 ### Feb 12
 * Time: 3 hours
 * Who: whole team
-* Decided to add a list of all users to all profile pages so that simulates a "follow" even though we're not working on that feature yet ![photo here](https://imgur.com/a/VsHfzKS)
+* Decided to add a list of all users to all profile pages so that simulates a "follow" even though we're not working on that feature yet ![photo here](https://i.imgur.com/e6LhULL.jpg)
