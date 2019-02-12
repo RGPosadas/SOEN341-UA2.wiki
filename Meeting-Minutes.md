@@ -35,7 +35,14 @@
 
 <br/> 
 
-### Feb 1
+### Feb 11
 * Time: ~ 2 hours
 * Who: whole team
 * Set up initial user DB and working on the register.html and login.html pages
+
+<br/> 
+
+### Feb 12
+* Time: 
+* Who:
+* 
