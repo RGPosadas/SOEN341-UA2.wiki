@@ -46,3 +46,4 @@
 * Time: 3 hours
 * Who: whole team
 * Decided to add a list of all users to all profile pages so that simulates a "follow" even though we're not working on that feature yet
+![Photo here](https://imgur.com/a/VsHfzKS)
