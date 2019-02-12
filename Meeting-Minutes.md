@@ -25,3 +25,17 @@
 * Time: ~ 1 hour
 * Who: @andresvidoza and @RGPosadas
 * We decided to have an example source to ensure everyone can run a server running Node.js locally
+
+<br/> 
+
+### Feb 8
+* Time: ~ 1 hour
+* Who: whole team
+* We assigned tasks to everyone, and change our database from MySQL and MongoDB
+
+<br/> 
+
+### Feb 1
+* Time: ~ 2 hours
+* Who: whole team
+* Set up initial user DB and working on the register.html and login.html pages
