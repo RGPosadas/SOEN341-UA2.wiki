@@ -16,4 +16,4 @@ Note: you need to at least finish one core feature and have major progress on th
 - [ ] equal workload balance
 - [ ] Create a milestone for sprint 3, and have some issues/user stories
 - [x] Better to have a wiki page about meeting minutes and document the summary in corresponding github issues.
-- [ ] CI: Does NOT need to have tests ready, but need to be linked to CI with empty tests
+- [x] CI: Does NOT need to have tests ready, but need to be linked to CI with empty tests
