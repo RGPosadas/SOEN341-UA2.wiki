@@ -9,11 +9,11 @@
 - [x] Allocate work to members using GitHub issue reports
 
 # Sprint 2
-- [ ] Work on 2 of the 3 core features will get 0.5:
+- [x] Work on 2 of the 3 core features will get 0.5:
 Note: you need to at least finish one core feature and have major progress on the second feature (needs to be almost done: working with some missing implementation or bugs are acceptable)
 - [x] Have issues about user stories
 - [x] Have task breakdown for each user story
-- [ ] equal workload balance
-- [ ] Create a milestone for sprint 3, and have some issues/user stories
+- [x] equal workload balance
+- [x] Create a milestone for sprint 3, and have some issues/user stories
 - [x] Better to have a wiki page about meeting minutes and document the summary in corresponding github issues.
 - [x] CI: Does NOT need to have tests ready, but need to be linked to CI with empty tests
