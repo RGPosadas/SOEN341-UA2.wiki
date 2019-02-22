@@ -46,3 +46,17 @@
 * Time: 3 hours
 * Who: whole team
 * Decided to add a list of all users to all profile pages so that simulates a "follow" even though we're not working on that feature yet ![photo here](https://i.imgur.com/e6LhULL.jpg)
+
+<br/> 
+
+### Feb 19
+* Time: 10 mins
+* Who: whole team
+* Delegated tasks and explained the the rest of the features
+
+<br/> 
+
+### Feb 22
+* Time: 20 mins
+* Who: whole team
+* Updated team about the sprint deliverables
