@@ -17,3 +17,22 @@ Note: you need to at least finish one core feature and have major progress on th
 - [x] Create a milestone for sprint 3, and have some issues/user stories
 - [x] Better to have a wiki page about meeting minutes and document the summary in corresponding github issues.
 - [x] CI: Does NOT need to have tests ready, but need to be linked to CI with empty tests
+
+# Sprint 3
+**General**
+- [ ] Done enough work?	0.5 : Finished all the 3 core features & they all work well in your environment
+**Planning**
+- [ ] Document the issues about the additional feature with risk & priority & story points for user stories
+- [ ] Finish the tasks on time and plan for next sprint , create milestone for sprint 4 and have some issues
+- [ ] Frequent meetings (scrum) with meeting minutes available
+**Design & Architecture**
+- [ ] Architecture (block diagram being cosistent with the code)
+**Code**
+- [ ] Quality of code, meaningful variable names
+**Repo**
+- [ ] 1.Commit logs descriptive, 2.commits referenced with issues, 3.discussion and 4.review on github items
+**Testing/Validation**
+- [ ] Continuous integration with testing executed for every commit
+- [ ] Acceptance testing for every user story (even for the US in prior Sprints)
+**Misc**
+- [ ] Show up in tutorials meeting with TA
