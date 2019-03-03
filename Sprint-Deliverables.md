@@ -29,14 +29,24 @@ Note: you need to at least finish one core feature and have major progress on th
 - [ ] Document the issues about the additional feature with risk & priority & story points for user stories
 - [ ] Finish the tasks on time and plan for next sprint , create milestone for sprint 4 and have some issues
 - [ ] Frequent meetings (scrum) with meeting minutes available
+
 **Design & Architecture**
+
 - [ ] Architecture (block diagram being cosistent with the code)
+
 **Code**
+
 - [ ] Quality of code, meaningful variable names
+
 **Repo**
+
 - [ ] 1.Commit logs descriptive, 2.commits referenced with issues, 3.discussion and 4.review on github items
+
 **Testing/Validation**
+
 - [ ] Continuous integration with testing executed for every commit
 - [ ] Acceptance testing for every user story (even for the US in prior Sprints)
+
 **Misc**
+
 - [ ] Show up in tutorials meeting with TA
