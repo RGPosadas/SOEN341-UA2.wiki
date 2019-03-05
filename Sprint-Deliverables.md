@@ -22,13 +22,13 @@ Note: you need to at least finish one core feature and have major progress on th
 
 **General**
 
-- [ ] Done enough work?	0.5 : Finished all the 3 core features & they all work well in your environment
+- [x] Done enough work?	0.5 : Finished all the 3 core features & they all work well in your environment
 
 **Planning**
 
-- [ ] Document the issues about the additional feature with risk & priority & story points for user stories
+- [x] Document the issues about the additional feature with risk & priority & story points for user stories
 - [ ] Finish the tasks on time and plan for next sprint , create milestone for sprint 4 and have some issues
-- [ ] Frequent meetings (scrum) with meeting minutes available
+- [x] Frequent meetings (scrum) with meeting minutes available
 
 **Design & Architecture**
 
@@ -36,11 +36,11 @@ Note: you need to at least finish one core feature and have major progress on th
 
 **Code**
 
-- [ ] Quality of code, meaningful variable names
+- [x] Quality of code, meaningful variable names
 
 **Repo**
 
-- [ ] 1.Commit logs descriptive, 2.commits referenced with issues, 3.discussion and 4.review on github items
+- [x] 1.Commit logs descriptive, 2.commits referenced with issues, 3.discussion and 4.review on github items
 
 **Testing/Validation**
 
