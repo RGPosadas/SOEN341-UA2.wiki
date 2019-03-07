@@ -44,9 +44,9 @@ Note: you need to at least finish one core feature and have major progress on th
 
 **Testing/Validation**
 
-- [ ] Continuous integration with testing executed for every commit
+- [x] Continuous integration with testing executed for every commit
 - [ ] Acceptance testing for every user story (even for the US in prior Sprints)
 
 **Misc**
 
-- [ ] Show up in tutorials meeting with TA
+- [x] Show up in tutorials meeting with TA
