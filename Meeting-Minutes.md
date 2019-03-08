@@ -60,3 +60,10 @@
 * Time: 20 mins
 * Who: whole team
 * Updated team about the sprint deliverables
+
+<br/> 
+
+### March 5
+* Time: 1 hour
+* Who: whole team
+* Update teams about Travis, and finish all core features
