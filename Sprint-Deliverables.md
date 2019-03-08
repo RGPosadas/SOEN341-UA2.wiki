@@ -27,12 +27,12 @@ Note: you need to at least finish one core feature and have major progress on th
 **Planning**
 
 - [x] Document the issues about the additional feature with risk & priority & story points for user stories
-- [ ] Finish the tasks on time and plan for next sprint , create milestone for sprint 4 and have some issues
+- [x] Finish the tasks on time and plan for next sprint , create milestone for sprint 4 and have some issues
 - [x] Frequent meetings (scrum) with meeting minutes available
 
 **Design & Architecture**
 
-- [ ] Architecture (block diagram being cosistent with the code)
+- [x] Architecture (block diagram being cosistent with the code)
 
 **Code**
 
