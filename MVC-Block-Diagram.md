@@ -1,1 +1,1 @@
-![MVC_KIWI](https://imgur.com/BUepO2e)
+![MVC_KIWI](https://i.imgur.com/BUepO2e.jpg)
