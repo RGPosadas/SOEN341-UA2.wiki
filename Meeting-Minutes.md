@@ -67,3 +67,10 @@
 * Time: 1 hour
 * Who: whole team
 * Update teams about Travis, and finish all core features
+
+<br/> 
+
+### March 22
+* Time: ~30 mins
+* Who: whole team
+* Decided that the person with the least commit count will do the code cleanup, and that all core features are done so now all that is left to do is front-end work and cleanup
