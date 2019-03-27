@@ -50,3 +50,15 @@ Note: you need to at least finish one core feature and have major progress on th
 **Misc**
 
 - [x] Show up in tutorials meeting with TA
+
+# Sprint 4
+- [ ] done enough work? have new stories or only cleanup? Finished all the core features and additional features & they all work well in your environment
+- [x] enforcement of planning and frequent meetings: Document the issues about the additional feature with risk & priority & story points for user stories
+- [ ] directory and package structure: files with similar functionality are organized in packages
+- [ ] quality of code: looks good
+- [ ] coding style enforced
+- [ ] commit logs descriptive, everything referenced, discussion and review on GitHub
+- [x] CI with testing for every commit
+- [ ] acceptance test for every user story: must have it for core features + extra feature
+- [ ] quality of test code: Test cases are testing different input groups
+- [x] show up in tutorial meetings with TA
