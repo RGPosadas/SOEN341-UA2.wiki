@@ -55,8 +55,8 @@ Note: you need to at least finish one core feature and have major progress on th
 - [x] done enough work? have new stories or only cleanup? Finished all the core features and additional features & they all work well in your environment
 - [x] enforcement of planning and frequent meetings: Document the issues about the additional feature with risk & priority & story points for user stories
 - [x] directory and package structure: files with similar functionality are organized in packages
-- [ ] quality of code: looks good
-- [ ] coding style enforced
+- [x] quality of code: looks good
+- [x] coding style enforced
 - [x] commit logs descriptive, everything referenced, discussion and review on GitHub
 - [x] CI with testing for every commit
 - [x] acceptance test for every user story: must have it for core features + extra feature
